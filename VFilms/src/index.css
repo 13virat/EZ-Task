@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Island+Moments&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Island Moments", cursive;
+}
+body {
+  margin: 0;
+  background-color: #fff5f2;
+  overflow-x: hidden;
+}
